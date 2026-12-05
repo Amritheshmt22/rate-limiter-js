@@ -1,0 +1,8 @@
+{
+  "name": "rate-limiter-js",
+  "version": "1.0.0",
+  "description": "Token bucket and sliding window rate limiters with Express-style middleware",
+  "main": "src/index.js",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "license": "MIT"
+}
